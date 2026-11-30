@@ -1,0 +1,78 @@
+/* Login page - Asheury Rose Hallyu Records */
+body {
+    background-color: #F7CAC9;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 60px 15px 15px;
+}
+.login_card {
+    position: relative;
+    width: 360px;
+    max-width: 100%;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+    text-align: center;
+}
+.login_logo {
+    width: 84px;
+    height: 84px;
+    margin-top: -42px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    padding: 2px;
+}
+.login_title {
+    color: #4f74b0;
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin: 10px 24px 20px;
+}
+.login_form {
+    padding: 0 28px 28px;
+}
+.login_form input[type="text"],
+.login_form input[type="password"] {
+    width: 100%;
+    height: 44px;
+    margin-bottom: 12px;
+    padding: 0 12px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    background-color: #f5f5f5;
+    font-size: 0.95rem;
+}
+.login_form input:focus {
+    outline: none;
+    border-color: #91A8D0;
+    background-color: #ffffff;
+}
+.btn_login {
+    margin-top: 6px;
+    padding: 10px 36px;
+    border: none;
+    border-radius: 4px;
+    background-color: #4f74b0;
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    box-shadow: 0 6px 16px rgba(79, 116, 176, 0.35);
+    cursor: pointer;
+}
+.btn_login:hover {
+    background-color: #3f6199;
+}
+.login_footer {
+    padding: 14px;
+    border-top: 1px solid #eeeeee;
+    border-radius: 0 0 10px 10px;
+    background-color: #f6f6f6;
+    font-size: 0.85rem;
+}
+.login_footer a {
+    color: #4f74b0;
+}
