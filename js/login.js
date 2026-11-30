@@ -1,5 +1,12 @@
 // Login page behavior: message box prompts for each object.
 (function () {
+    // If the session expired while a page was open inside the Admin display area,
+    // show the Login page full-screen instead of inside the frame.
+    if (window.top !== window.self) {
+        window.top.location.href = window.location.href;
+        return;
+    }
+
     var form = document.getElementById("login_form");
     var userBox = document.getElementById("username");
     var passBox = document.getElementById("password");

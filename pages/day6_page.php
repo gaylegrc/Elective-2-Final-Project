@@ -1,5 +1,5 @@
 <?php
-session_start();
+require_once __DIR__ . '/../php/auth_check.php'; // login required (also starts the session)
 
 // ALBUM DATA
 $albums = [
