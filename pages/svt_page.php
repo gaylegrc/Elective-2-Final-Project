@@ -207,7 +207,7 @@ $locked_item = (!$_SESSION["paid"] && $_SESSION["totals"]["qty"] > 0) ? $_SESSIO
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
 
     <!-- CSS Script -->
-    <link rel="stylesheet" href="../CSS/kpop.css">
+    <link rel="stylesheet" href="../css/kpop.css">
 </head>
 <body>
 
