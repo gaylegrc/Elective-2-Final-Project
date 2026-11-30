@@ -1,0 +1,147 @@
+body {
+    background-color: #F7CAC9;
+}
+img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+.pic_group {text-align: center;}
+.pic_group .pic_option div {
+    width: 180px;
+    height: 190px;
+    border: 10px solid #91A8D0;
+    background-color: #91A8D0;
+    overflow: hidden;
+    box-shadow: 0 0 5px;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.pic_option {
+    display: inline-block;
+    vertical-align: top;
+    margin: 5px;
+    margin-bottom: 5px;
+    cursor: pointer;                 
+}
+.pic_option:hover img {              
+    opacity: 0.85;
+}
+.pic_price {
+    display: block;
+    font-weight: bold;
+}
+.wrapped-label {
+  display: block; 
+  max-width: 175px; 
+}
+.option_row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.discount_option {
+    display: flex;
+    align-items: center;
+    margin-right: 20px;
+    white-space: nowrap;
+}
+.discount_option input[type=radio] {
+    transform: scale(1.5);
+    margin-right: 5px;
+}
+.input_box {
+    width: 100%;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+.input_box span {
+    width: 180px;
+    margin-left: 50px;
+}
+input[readonly] {
+    background-color: #dee2e6;
+    cursor: not-allowed;
+}
+.order_details_col {
+    width: 40%;
+    min-width: 320px;
+    flex: 1 1 320px;
+}
+.discount_col {
+    width: 55%;
+    min-width: 380px;
+    flex: 1 1 380px;
+}
+.pos_controls {
+    width: 100%;  
+}
+.action_row {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    gap: 8px;
+    margin-bottom: 10px;
+}
+.btn_process {
+    height: 55px;
+    padding: 0 20px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+.numpad_row {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+}
+.numpad_enter {
+    flex: 1;
+    border: none;
+    border-radius: 4px;
+    background-color: green;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    cursor: pointer;
+}
+.numpad_grid {
+    flex: 2;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 55px;   
+    gap: 8px;               
+}
+.numpad_btn {
+    border: none;
+    border-radius: 4px;
+    background-color: #2b2f3a;
+    color: white;
+    font-size: 18px;        
+    font-weight: bold;
+    cursor: pointer;
+}
+.numpad_delete {
+    background-color: #d9534f;
+}
+#m_img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 6px;
+}
+.album_detail p {
+    margin-bottom: 6px;
+}
+#albumModal .modal-header {
+    background-color: #91A8D0;
+    color: white; 
+}
+#albumModal .modal-body {
+    background-color: #F7CAC9;
+}
+#albumModal .modal-footer {
+    background-color: #91A8D0;
+    border-top: none; 
+}
