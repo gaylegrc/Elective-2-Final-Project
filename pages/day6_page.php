@@ -180,7 +180,7 @@ $locked_item = (!$_SESSION["paid"] && $_SESSION["totals"]["qty"] > 0) ? $_SESSIO
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hallyu Groove Records</title>
+    <title>Asheury Rose Hallyu Records</title>
     <!-- Latest compiled and minified CSS -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
 
@@ -200,13 +200,12 @@ $locked_item = (!$_SESSION["paid"] && $_SESSION["totals"]["qty"] > 0) ? $_SESSIO
 
     <div class="container">
         <form action="day6_page.php" method="POST">
-        <h1 class="text-center" style="padding-top:40px; padding-bottom:10px; font-family:Georgia; font-weight:bold;">Hallyu Groove Records</h1>
+        <h1 class="text-center" style="padding-top:40px; padding-bottom:10px; font-family:Georgia; font-weight:bold;">Asheury Rose Hallyu Records</h1>
         <h2 class="text-center" style="padding-top:20px; padding-bottom:10px; font-family:Impact;">DAY6 (데이식스)</h2>
         <div style="margin-top:30px; margin-bottom:10px">
             <button id="search" type="button" name="search_btn" class="btn btn-danger" style="padding:5px; margin-bottom:5px; margin-left:40px; width:130px"
                     onclick="window.location.href = document.getElementById('group_option').value">SEARCH</button>
             <select id="group_option" name="group_option"  style="width:250px; height:36px; padding:5px">
-                <option value="main_page.php">---------------select group</option>
                 <option value="svt_page.php">SEVENTEEN (세븐틴)</option>
                 <option value="exo_page.php">EXO (엑소)</option>
                 <option value="nct_page.php">NCT (엔시티)</option>
