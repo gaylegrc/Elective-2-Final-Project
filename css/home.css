@@ -1,0 +1,37 @@
+/* Home page and "coming soon" page - shown inside the Admin display area */
+body {
+    margin: 0;
+    padding: 28px 32px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222222;
+    background-color: #ffffff;
+}
+.page_title {
+    margin: 0 0 4px;
+    font-size: 1.9rem;
+    font-weight: 400;
+}
+.page_tagline {
+    margin: 0 0 28px;
+    font-size: 0.85rem;
+    color: #555555;
+}
+.welcome_card {
+    display: inline-block;
+    min-width: 280px;
+    max-width: 100%;
+    padding: 18px 24px;
+    border-left: 6px solid #F7CAC9;
+    border-radius: 4px;
+    background-color: #fdf3f3;
+}
+.welcome_card h2 {
+    margin: 0 0 6px;
+    font-size: 1.15rem;
+    font-weight: bold;
+}
+.welcome_card p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #444444;
+}
