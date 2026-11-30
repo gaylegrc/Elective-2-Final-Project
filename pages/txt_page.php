@@ -194,7 +194,7 @@ $locked_item = (!$_SESSION["paid"] && $_SESSION["totals"]["qty"] > 0) ? $_SESSIO
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
 
     <!-- CSS Script -->
-    <link rel="stylesheet" href="CSS/kpop.css">
+    <link rel="stylesheet" href="../css/kpop.css">
 </head>
 <body>
 
@@ -220,13 +220,13 @@ $locked_item = (!$_SESSION["paid"] && $_SESSION["totals"]["qty"] > 0) ? $_SESSIO
             <?php foreach ($albums as $a): ?>
             <div class="pic_option"
                  data-name="<?php echo htmlspecialchars($a["name"]); ?>"
-                 data-img="albums/<?php echo htmlspecialchars($a["file"]); ?>"
+                 data-img="../images/albums/<?php echo htmlspecialchars($a["file"]); ?>"
                  data-year="<?php echo $a["year"]; ?>"
                  data-artist="TXT (투모로우바이투게더)"
                  data-songs="<?php echo $a["songs"]; ?>"
                  data-price="<?php echo number_format($a["price"], 2, ".", ""); ?>"
                  data-desc="<?php echo htmlspecialchars($a["desc"]); ?>">
-                <div><img src="albums/<?php echo htmlspecialchars($a["file"]); ?>" alt="<?php echo htmlspecialchars($a["name"]); ?>"></div>
+                <div><img src="../images/albums/<?php echo htmlspecialchars($a["file"]); ?>" alt="<?php echo htmlspecialchars($a["name"]); ?>"></div>
                 <span class="pic_price">₱<?php echo number_format($a["price"], 2); ?></span>
                 <label class="<?php echo (strlen($a["name"]) > 18) ? 'wrapped-label' : ''; ?>"><?php echo htmlspecialchars($a["name"]); ?></label>
             </div>

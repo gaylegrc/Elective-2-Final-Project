@@ -3,32 +3,46 @@ session_start();
 
 // ALBUM DATA
 $albums = [
-    ["name" => "The Day", "file" => "day.jpeg", "price" => 730.00, "year" => 2015, "songs" => 6,
-     "desc" => "DAY6's phenomenal debut mini-album showcasing a unique alternative rock sound, led by the track \"Congratulations\"."],
-    ["name" => "Daydream", "file" => "daydream.jpeg", "price" => 755.00, "year" => 2016, "songs" => 6,
-     "desc" => "The sophomore 2nd mini-album featuring rich band instrumentation and emotional lyrics, highlighted by \"Letting Go\"."],
-    ["name" => "Sunrise", "file" => "sunrise.jpg", "price" => 900.00, "year" => 2017, "songs" => 14,
-     "desc" => "Their first full-length studio compilation album celebrating their 2017 Every DAY6 project with hits like \"I Wait\" and \"You Were Beautiful\"."],
-    ["name" => "Moonrise", "file" => "moonrise.jpeg", "price" => 888.00, "year" => 2017, "songs" => 18,
-     "desc" => "The second full-length album concluding the Every DAY6 series, featuring heartfelt rock anthems like \"I Like You\"."],
-    ["name" => "Shoot Me: Youth Part 1", "file" => "shoot_me.jpg", "price" => 888.00, "year" => 2018, "songs" => 7,
-     "desc" => "The 3rd mini-album exploring deep emotional friction in relationships, led by the powerful rock title track \"Shoot Me\"."],
-    ["name" => "Remember Us: Youth Part 2", "file" => "remember_us.jpeg", "price" => 820.00, "year" => 2018, "songs" => 8,
-     "desc" => "A retro-themed 4th mini-album blending 1980s synth-pop elements with modern rock, headlined by \"Days Gone By\"."],
-    ["name" => "The Book of Us: Gravity", "file" => "gravity.jpg", "price" => 888.00, "year" => 2019, "songs" => 6,
-     "desc" => "The 5th mini-album launching their conceptual 'Book of Us' series, featuring the energetic stadium-rock hit \"Time of Our Life\"."],
-    ["name" => "The Book of Us: Entropy", "file" => "entropy.jpeg", "price" => 880.00, "year" => 2019, "songs" => 11,
-     "desc" => "The 3rd full-length studio album exploring how emotions change and react, anchored by the upbeat track \"Sweet Chaos\"."],
-    ["name" => "The Book of Us: The Demon", "file" => "demon.jpeg", "price" => 1000.00, "year" => 2020, "songs" => 8,
-     "desc" => "The 6th mini-album capturing feelings of being worn out by love, highlighted by the poignant title track \"Zombie\"."],
-    ["name" => "The Book of Us: Negentropy", "file" => "negentropy.jpeg", "price" => 755.00, "year" => 2021, "songs" => 7,
-     "desc" => "The final chapter of the Book of Us series delivering a warm message of healing, recovery, and love through \"You Make Me\"."],
-    ["name" => "Fourever", "file" => "fourever.jpeg", "price" => 600.00, "year" => 2024, "songs" => 7,
-     "desc" => "A triumphant 8th mini-album marking the group's long-awaited full reunion, led by the refreshing anthem \"Welcome to the Show\"."],
-    ["name" => "Band Aid", "file" => "band_aid.jpeg", "price" => 655.00, "year" => 2024, "songs" => 8,
-     "desc" => "The comforting 9th mini-album acting as emotional first aid for listeners, featuring the cheerful focus track \"Melt Down\"."],
-    ["name" => "The DECADE", "file" => "decade.jpg", "price" => 800.00, "year" => 2025, "songs" => 10,
-     "desc" => "A milestone celebratory album commemorating ten years of DAY6's timeless musical journey and bond with My Days."],
+    ["name" => "Boys Be", "file" => "boys_be.jpeg", "price" => 813.12, "year" => 2015, "songs" => 5,
+     "desc" => "The energetic 2nd mini-album depicting vibrant youth, featuring the infectious breakout title track \"Mansae\"."],
+    ["name" => "Love & Letter", "file" => "love_letter.jpeg" , "price" => 1161.60, "year" => 2016, "songs" => 15,
+     "desc" => "The group's first full-length studio album, featuring the breakout cheerful hit title track \"Pretty U\"."],
+    ["name" => "Going Seventeen", "file" => "going_seventeen.jpeg", "price" => 987.36, "year" => 2016, "songs" => 8,
+     "desc" => "The 3rd mini-album exploring passionate youth, anchored by the dynamic hip-hop and dance title track \"Boom Boom\"."],
+    ["name" => "Al1", "file" => "al1.jpeg", "price" => 857.53, "year" => 2017, "songs" => 6,
+     "desc" => "A pivotal 4th mini-album showcasing a more mature, emotional electronic-pop sound anchored by the smash hit \"Don't Wanna Cry\"."],
+    ["name" => "Teen, Age", "file" => "teen_age.png", "price" => 1161.60, "year" => 2017, "songs" => 13,
+     "desc" => "Their second full-length studio album, celebrating youth with diverse unit tracks and the energetic anthem \"Clap\"."],
+    ["name" => "Director's Cut", "file" => "directors_cut.jpeg", "price" => 1103.52, "year" => 2018, "songs" => 17,
+     "desc" => "A special album acting as a continuation of their Teen, Age era, featuring fresh singles like \"Thanks\"."],
+    ["name" => "You Make My Day", "file" => "ymm_day.jpeg", "price" => 1045.44, "year" => 2018, "songs" => 6,
+     "desc" => "The 5th mini-album delivering refreshing summer energy, highlighted by the bright and breezy title track \"Oh My!\"."],
+    ["name" => "You Made My Dawn", "file" => "ymm_dawn.jpg","price" => 1103.52, "year" => 2019, "songs" => 6,
+     "desc" => "The 6th mini-album transitioning from night to dawn, featuring the emotional power ballad hit \"Home\"."],
+    ["name" => "An Ode", "file" => "ode.png", "price" => 981.56,  "year" => 2019, "songs" => 11,
+     "desc" => "A darker, critically acclaimed third full-length album exploring internal fears and growth, led by the song \"Fear\"."],
+    ["name" => "Heng:garæ", "file" => "henggarae.png", "price" => 865.40,  "year" => 2020, "songs" => 6,
+     "desc" => "A refreshing 7th mini-album centered around youth and chasing dreams, featuring the vibrant summer track \"Left & Right\"."],
+    ["name" => "Semicolon", "file" => "semicolon.jpeg", "price" => 935.09,  "year" => 2020, "songs" => 6,
+     "desc" => "A special youth-focused mini-album encouraging people to take a break, featuring the swing-genre upbeat title track \"Home;Run\"."],
+    ["name" => "Your Choice", "file" => "your_choice.jpeg", "price" => 1103.52, "year" => 2021, "songs" => 6,
+     "desc" => "The 8th mini-album exploring expressions of love and connectivity, led by the breezy summer track \"Ready to Love\"."],
+    ["name" => "Attacca", "file" => "attacca.jpeg", "price" => 887.19,  "year" => 2021, "songs" => 7,
+     "desc" => "The passionate 9th mini-album centered on fiery romantic urges, anchored by the high-energy title track \"Rock with you\"."],
+    ["name" => "Face the Sun", "file" => "face_the_sun.jpeg", "price" => 1144.18, "year" => 2022, "songs" => 9,
+     "desc" => "Their fourth full-length studio album representing ambition and overcoming inner shadows, headlined by the fiery track \"HOT\"."],
+    ["name" => "Sector 17", "file" => "sector17.jpg", "price" => 1509.00, "year" => 2022, "songs" => 13,
+     "desc" => "The repackaged 4th studio album expanding into a new world of their own, featuring the joyful title track \"_WORLD\"."],
+    ["name" => "FML", "file" => "fml.jpg", "price" => 1161.60, "year" => 2023, "songs" => 6,
+     "desc" => "A record-breaking 10th mini-album delivering comfort and resilience through double title tracks \"F*ck My Life\" and \"Super\"."],
+    ["name" => "Seventeenth Heaven", "file" => "seventeenth_heaven.png", "price" => 1277.76, "year" => 2023, "songs" => 8,
+     "desc" => "The 11th mini-album capturing a festival-like atmosphere of happiness, featuring the upbeat focus track \"God of Music\"."],
+    ["name" => "17 Is Right Here", "file" => "17_isrighthere.jpeg", "price" => 2396.00, "year" => 2024, "songs" => 33,
+     "desc" => "A massive first Korean compilation/best-of album summarizing their legendary career journey along with new tracks like \"Cheers to Youth\"."],
+    ["name" => "Spill the Feels", "file" => "spill_the_feels.jpeg", "price" => 936.00,  "year" => 2024, "songs" => 6,
+     "desc" => "The 12th mini-album focusing on emotional honesty and vulnerability, led by the collaboration track \"LOVE, MONEY, FAME\" (feat. DJ Khaled)."],
+    ["name" => "Happy Burst Day", "file" => "hbd.jpg", "price" => 1058.39, "year" => 2025, "songs" => 17,
+     "desc" => "Their milestone 5th studio album celebrating a decade together as a group, featuring the lead single \"Thunder\"."],
 ];
 
 // DISCOUNT RATES
@@ -49,7 +63,6 @@ if ($_SERVER["REQUEST_METHOD"] !== "POST" || !isset($_SESSION["totals"])) {
     $_SESSION["paid"]       = false;
     $_SESSION["order_item"] = "";
 }
-
 // Number formatting helpers
 function fmt($n) {
     return ($n === "" || $n === null) ? "" : number_format((float)$n, 2);
@@ -194,24 +207,24 @@ $locked_item = (!$_SESSION["paid"] && $_SESSION["totals"]["qty"] > 0) ? $_SESSIO
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
 
     <!-- CSS Script -->
-    <link rel="stylesheet" href="CSS/kpop.css">
+    <link rel="stylesheet" href="../css/kpop.css">
 </head>
 <body>
 
     <div class="container">
-        <form action="day6_page.php" method="POST">
+        <form action="svt_page.php" method="POST">
         <h1 class="text-center" style="padding-top:40px; padding-bottom:10px; font-family:Georgia; font-weight:bold;">Hallyu Groove Records</h1>
-        <h2 class="text-center" style="padding-top:20px; padding-bottom:10px; font-family:Impact;">DAY6 (데이식스)</h2>
+        <h2 class="text-center" style="padding-top:20px; padding-bottom:10px; font-family:Impact;">SEVENTEEN (세븐틴)</h2>
         <div style="margin-top:30px; margin-bottom:10px">
             <button id="search" type="button" name="search_btn" class="btn btn-danger" style="padding:5px; margin-bottom:5px; margin-left:40px; width:130px"
                     onclick="window.location.href = document.getElementById('group_option').value">SEARCH</button>
             <select id="group_option" name="group_option"  style="width:250px; height:36px; padding:5px">
                 <option value="main_page.php">---------------select group</option>
-                <option value="svt_page.php">SEVENTEEN (세븐틴)</option>
+                <option value="svt_page.php" selected>SEVENTEEN (세븐틴)</option>
                 <option value="exo_page.php">EXO (엑소)</option>
                 <option value="nct_page.php">NCT (엔시티)</option>
                 <option value="txt_page.php">TXT (투모로우바이투게더)</option>
-                <option value="day6_page.php" selected>DAY6 (데이식스)</option>
+                <option value="day6_page.php">DAY6 (데이식스)</option>
             </select>
         </div>
 
@@ -220,15 +233,15 @@ $locked_item = (!$_SESSION["paid"] && $_SESSION["totals"]["qty"] > 0) ? $_SESSIO
             <?php foreach ($albums as $a): ?>
             <div class="pic_option"
                  data-name="<?php echo htmlspecialchars($a["name"]); ?>"
-                 data-img="albums/<?php echo htmlspecialchars($a["file"]); ?>"
+                 data-img="../images/albums/<?php echo htmlspecialchars($a["file"]); ?>"
                  data-year="<?php echo $a["year"]; ?>"
-                 data-artist="DAY6 (데이식스)"
+                 data-artist="SEVENTEEN (세븐틴)"
                  data-songs="<?php echo $a["songs"]; ?>"
                  data-price="<?php echo number_format($a["price"], 2, ".", ""); ?>"
                  data-desc="<?php echo htmlspecialchars($a["desc"]); ?>">
-                <div><img src="albums/<?php echo htmlspecialchars($a["file"]); ?>" alt="<?php echo htmlspecialchars($a["name"]); ?>"></div>
+                <div><img src="../images/albums/<?php echo htmlspecialchars($a["file"]); ?>" alt="<?php echo htmlspecialchars($a["name"]); ?>"></div>
                 <span class="pic_price">₱<?php echo number_format($a["price"], 2); ?></span>
-                <label class="<?php echo (strlen($a["name"]) > 18) ? 'wrapped-label' : ''; ?>"><?php echo htmlspecialchars($a["name"]); ?></label>
+                <label><?php echo htmlspecialchars($a["name"]); ?></label>
             </div>
             <?php endforeach; ?>
         </div>
