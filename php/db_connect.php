@@ -15,7 +15,7 @@ $db_host = getenv('DB_HOST') ?: 'localhost';
 $db_user = getenv('DB_USER') ?: 'root';
 $db_pass = getenv('DB_PASS') !== false ? getenv('DB_PASS') : '';
 $db_name = getenv('DB_NAME') ?: 'asheury_rose_db';
-$db_port = (int)(getenv('DB_PORT') ?: 3307);
+$db_port = (int)(getenv('DB_PORT') ?: 3306);
 
 // Throw exceptions on MySQL errors so they can be caught and prompted.
 mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
