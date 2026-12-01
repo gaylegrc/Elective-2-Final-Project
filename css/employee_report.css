@@ -1,0 +1,69 @@
+/* Employee Report page (loads inside the Admin display area) */
+body {
+    padding: 24px 28px 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222222;
+    background-color: #ffffff;
+}
+.report_title {
+    margin: 0 0 4px;
+    font-size: 1.6rem;
+    font-weight: 500;
+}
+.report_hint {
+    margin: 0 0 14px;
+    font-size: 0.85rem;
+    color: #666666;
+}
+.search_form {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-bottom: 8px;
+}
+.search_form label {
+    margin: 0 8px 0 0;
+    font-size: 0.85rem;
+}
+.search_form input[type="text"] {
+    width: 200px;
+    margin-right: 6px;
+}
+.report_table {
+    margin-bottom: 6px;
+    font-size: 0.85rem;
+}
+.report_table thead th {
+    border-bottom: none;
+    background-color: #800000;
+    color: #ffffff;
+    white-space: nowrap;
+}
+.report_table td {
+    vertical-align: middle;
+}
+.emp_row {
+    cursor: pointer;
+}
+.emp_row:hover,
+.emp_row:focus {
+    background-color: #fdf3f3;
+    outline: none;
+}
+.emp_row a {
+    color: inherit;
+}
+.report_count {
+    margin: 0;
+    font-size: 0.8rem;
+    color: #666666;
+}
+.empty_row td {
+    padding: 22px 12px;
+    text-align: center;
+    color: #666666;
+}
+@media (max-width: 767px) {
+    body { padding: 16px 12px 30px; }
+    .search_form { justify-content: flex-start; flex-wrap: wrap; }
+}
