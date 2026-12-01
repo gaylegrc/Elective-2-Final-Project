@@ -1,0 +1,7 @@
+# Uploaded employee photos stay on the server, not in Git
+images/employees/*
+!images/employees/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
