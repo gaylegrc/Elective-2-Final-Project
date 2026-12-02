@@ -1,6 +1,7 @@
 <?php
 /**
- * payroll_lookup.php - used by the SEARCH button of the Payroll page.
+ * payroll_lookup.php - employee lookup used by the SEARCH button of the Payroll
+ * page and of the User Account page.
  * GET ?emp=<employee number>  ->  JSON with the employee's information.
  */
 require_once __DIR__ . '/session_init.php';
@@ -22,7 +23,7 @@ if ($emp === '' || !preg_match('/^[A-Za-z0-9-]{1,20}$/', $emp)) {
 }
 
 $stmt = $conn->prepare(
-    'SELECT employee_number, first_name, middle_name, last_name, civil_status,
+    'SELECT employee_number, first_name, middle_name, last_name, suffix, civil_status,
             qualified_dependents_status, employee_status, designation, department,
             paydate, picture_path
        FROM employees WHERE employee_number = ? LIMIT 1'
@@ -51,6 +52,7 @@ echo json_encode([
         'first_name'      => (string)$row['first_name'],
         'middle_name'     => (string)$row['middle_name'],
         'last_name'       => (string)$row['last_name'],
+        'suffix'          => (string)$row['suffix'],
         'civil_status'    => (string)$row['civil_status'],
         'qualified_dependents_status' => (string)$row['qualified_dependents_status'],
         'employee_status' => (string)$row['employee_status'],
