@@ -1,0 +1,4 @@
+/* User Account Report page: extra styles on top of employee_report.css */
+.report_table tr.inactive_row td {
+    color: #8a8a8a;
+}

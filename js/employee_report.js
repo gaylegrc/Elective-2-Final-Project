@@ -1,4 +1,4 @@
-// Shared by the Employee, Payroll and POS Sales reports: clicking a row opens that
+// Shared by the Employee, Payroll, POS Sales and User Account reports: clicking a row opens that
 // record on its own page; the search box gets the cursor when it is empty.
 (function () {
     var rows = document.querySelectorAll(".emp_row");
@@ -18,6 +18,6 @@
     });
 
     // Cursor in the search box when the report has no search text yet
-    var box = document.getElementById("emp_no") || document.getElementById("sale_id");
+    var box = document.querySelector(".search_form input[type=\"text\"]");
     if (box && box.value === "") { box.focus(); }
 })();
