@@ -1,0 +1,62 @@
+/* User Account page (loads inside the Admin display area) */
+body {
+    padding: 24px 28px 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222222;
+    background-color: #f7f7f7;
+}
+.account_card {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 24px 28px 20px;
+    border-radius: 4px;
+    background-color: #ffffff;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.12);
+}
+.account_title {
+    margin: 0 0 18px;
+    font-size: 1.9rem;
+    font-weight: 500;
+}
+.edit_notice {
+    margin: -8px 0 14px;
+    font-size: 0.85rem;
+    color: #8a5a00;
+}
+.form_panel {
+    padding: 18px 20px 6px;
+    background-color: #f1f1f1;
+}
+.form_panel label {
+    margin-bottom: 2px;
+    font-size: 0.8rem;
+    color: #333333;
+}
+.form_panel input[readonly] {
+    background-color: #e9ecef;
+}
+.photo_box {
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 8px;
+    overflow: hidden;
+    border: 1px solid #dddddd;
+    background-color: #ffffff;
+}
+.photo_box img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.account_buttons {
+    padding: 6px 0 14px;
+}
+.account_buttons .btn {
+    min-width: 90px;
+    margin-right: 4px;
+}
+@media (max-width: 767px) {
+    body { padding: 14px 10px 30px; }
+    .account_card { padding: 16px 14px; }
+}
