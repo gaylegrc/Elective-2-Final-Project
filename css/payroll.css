@@ -1,0 +1,88 @@
+/* Payroll page (loads inside the Admin display area) */
+body {
+    padding: 20px 28px 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222222;
+    background-color: #ffffff;
+}
+.store_name {
+    margin: 0;
+    text-align: center;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #555555;
+}
+.form_title {
+    margin: 2px 0 20px;
+    text-align: center;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.8rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+.edit_notice {
+    margin: -8px 0 16px;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #8a5a00;
+}
+.section_heading {
+    margin: 18px 0 8px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+.col-lg-6 > .section_heading:first-child {
+    margin-top: 0;
+}
+.photo_box {
+    width: 150px;
+    height: 150px;
+    margin: 0 0 12px 8px;
+    overflow: hidden;
+    border: 1px solid #cccccc;
+    background-color: #ffffff;
+}
+.photo_box img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+/* label on the left, box on the right (like the PDF) */
+.pay_row {
+    display: grid;
+    grid-template-columns: 48% 1fr;
+    align-items: center;
+    column-gap: 8px;
+    margin-bottom: 6px;
+}
+.pay_row label {
+    margin: 0;
+    padding-left: 8px;
+    font-size: 0.8rem;
+    color: #333333;
+}
+.pay_row input[readonly] {
+    background-color: #e9ecef;
+}
+/* hide the little up/down arrows of number boxes */
+.pay_row input[type="number"] {
+    -moz-appearance: textfield;
+}
+.pay_row input[type="number"]::-webkit-outer-spin-button,
+.pay_row input[type="number"]::-webkit-inner-spin-button {
+    margin: 0;
+    -webkit-appearance: none;
+}
+.pay_buttons {
+    margin-top: 18px;
+}
+.pay_buttons .btn {
+    margin: 0 4px 6px 0;
+}
+@media (max-width: 575px) {
+    body { padding: 16px 12px 30px; }
+    .pay_row { grid-template-columns: 1fr; row-gap: 2px; }
+}
