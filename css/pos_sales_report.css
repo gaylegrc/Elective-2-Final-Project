@@ -1,0 +1,9 @@
+/* POS Sales Report page: extra styles on top of employee_report.css */
+.report_table th.num,
+.report_table td.num {
+    text-align: right;
+    white-space: nowrap;
+}
+.report_table td.no_wrap {
+    white-space: nowrap;
+}
