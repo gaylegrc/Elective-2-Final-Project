@@ -35,3 +35,172 @@ body {
     font-size: 0.95rem;
     color: #444444;
 }
+
+/* ===================== Home page (introduction) ===================== */
+.home_body {
+    max-width: 1060px;
+    margin: 0 auto;
+    padding: 20px 24px 48px;
+    background-color: #ffffff;
+    color: #3d4663;
+    line-height: 1.55;
+}
+.home_banner {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+    box-shadow: 0 6px 22px rgba(145, 168, 209, 0.35);
+}
+.home_welcome {
+    margin: 16px 4px 28px;
+    padding: 10px 16px;
+    border-left: 5px solid #f7cac9;
+    border-radius: 4px;
+    background-color: #fdf3f3;
+    font-size: 0.92rem;
+    color: #4a4f66;
+}
+
+/* introduction: logo on the left, text on the right */
+.home_intro {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    margin-bottom: 40px;
+}
+.home_logo {
+    flex: 0 0 auto;
+    width: 240px;
+    height: 240px;
+    object-fit: contain;      /* show the whole logo, including the lettering around the edge */
+    mix-blend-mode: multiply; /* its white background blends into the page */
+}
+.home_intro_text h1 {
+    margin: 0 0 4px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.9rem;
+    font-weight: 600;
+    color: #4f6492;
+}
+.home_lead {
+    margin: 0 0 14px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.1rem;
+    font-style: italic;
+    color: #a8646c;
+}
+.home_intro_text p {
+    margin: 0 0 10px;
+    font-size: 0.98rem;
+    color: #444a63;
+}
+
+/* sections */
+.home_section {
+    margin-bottom: 40px;
+}
+.home_section h2 {
+    margin: 0 0 6px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #f7cac9;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #4f6492;
+}
+.home_section_note {
+    margin: 8px 0 16px;
+    font-size: 0.9rem;
+    color: #5b6078;
+}
+
+/* shop by group */
+.group_grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+}
+.group_card {
+    display: block;
+    overflow: hidden;
+    border: 1px solid #e3e8f4;
+    border-radius: 10px;
+    background-color: #ffffff;
+    text-align: center;
+    text-decoration: none;
+    color: #3d4663;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.group_card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+.group_card span {
+    display: block;
+    padding: 9px 4px 11px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    font-size: 0.9rem;
+}
+.group_card:hover,
+.group_card:focus {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(145, 168, 209, 0.4);
+    outline: none;
+    color: #4f6492;
+}
+
+/* what you can do here */
+.feature_grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-top: 16px;
+}
+.feature_card {
+    display: block;
+    padding: 16px 18px 18px;
+    border: 1px solid #e3e8f4;
+    border-top-width: 5px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    text-decoration: none;
+    color: #3d4663;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.feature_blue { border-top-color: #91a8d1; }
+.feature_pink { border-top-color: #f7cac9; }
+.feature_card h3 {
+    margin: 0 0 6px;
+    font-size: 1.02rem;
+    font-weight: bold;
+    color: #4f6492;
+}
+.feature_card p {
+    margin: 0;
+    font-size: 0.88rem;
+    color: #565c75;
+}
+.feature_card:hover,
+.feature_card:focus {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(145, 168, 209, 0.4);
+    outline: none;
+}
+
+/* narrower display area / phones */
+@media (max-width: 900px) {
+    .home_intro { flex-direction: column; text-align: center; gap: 18px; }
+    .home_logo { width: 200px; height: 200px; }
+    .group_grid { grid-template-columns: repeat(3, 1fr); }
+    .feature_grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 520px) {
+    .home_body { padding: 14px 12px 36px; }
+    .group_grid { grid-template-columns: repeat(2, 1fr); }
+    .feature_grid { grid-template-columns: 1fr; }
+    .home_intro_text h1 { font-size: 1.5rem; }
+}
