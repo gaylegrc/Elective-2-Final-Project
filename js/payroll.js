@@ -7,9 +7,11 @@
 
     function byId(id) { return document.getElementById(id); }
 
-    // Number boxes the user types in
-    var INPUT_IDS = ["basic_rate", "basic_hours", "honor_rate", "honor_hours", "other_rate", "other_hours",
-                     "sss_loan", "pagibig_loan", "fs_deposit", "fs_loan", "salary_loan", "other_loans"];
+    // Number boxes the user types in, split by earnings vs. other deductions
+    var INCOME_INPUT_IDS = ["basic_rate", "basic_hours", "honor_rate", "honor_hours", "other_rate", "other_hours"];
+    var DEDUCTION_INPUT_IDS = ["sss_loan", "pagibig_loan", "fs_deposit", "fs_loan", "salary_loan", "other_loans"];
+    var INPUT_IDS = INCOME_INPUT_IDS.concat(DEDUCTION_INPUT_IDS);
+
     // Grey boxes that are computed
     var COMPUTED_IDS = ["basic_income", "honor_income", "other_income", "gross_income",
                         "sss", "philhealth", "pagibig", "income_tax", "total_deductions", "net_income"];
@@ -45,12 +47,21 @@
         showIncome("honor_rate", "honor_hours", "honor_income");
         showIncome("other_rate", "other_hours", "other_income");
     }
-    // Any change to an income or loan box makes the old results out of date: clear them
-    INPUT_IDS.forEach(function (id) {
+
+    // Changing earnings invalidates gross income, statutory contributions, and net income
+    INCOME_INPUT_IDS.forEach(function (id) {
         byId(id).addEventListener("input", function () {
             var keep = ["basic_income", "honor_income", "other_income"];
             clearBoxes(COMPUTED_IDS.filter(function (c) { return keep.indexOf(c) === -1; }));
             updateIncomes();
+        });
+    });
+
+    // Changing loans/other deductions keeps gross income & statutory contributions,
+    // clearing only total deductions and net income until NET INCOME is clicked
+    DEDUCTION_INPUT_IDS.forEach(function (id) {
+        byId(id).addEventListener("input", function () {
+            clearBoxes(["total_deductions", "net_income"]);
         });
     });
 

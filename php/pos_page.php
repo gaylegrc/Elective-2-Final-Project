@@ -231,7 +231,7 @@ if ($is_post) {
 
                     $order['done'] = true;
                     $order['sale_ids'] = $ids;
-                    $message = 'Checkout successful! Sale ID: ' . implode(', ', $ids) . '. Thank you for shopping.';
+                    $message = 'Checkout successful! Thank you for shopping.';
                     $message_type = 'success';
                 } catch (mysqli_sql_exception $ex) {
                     try { $conn->rollback(); } catch (mysqli_sql_exception $ignore) {}

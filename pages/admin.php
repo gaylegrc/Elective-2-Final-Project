@@ -1,10 +1,7 @@
 <?php
 require_once __DIR__ . '/../php/auth_check.php';
 
-// Sidebar menu: label => page(s) that belong to it.
-// The first file is what opens in the display area. If that file does not
-// exist yet, the "coming soon" page is shown instead (so no broken links).
-$menu = [
+$all_menu = [
     ['label' => 'Home',                 'files' => ['home.php']],
     ['label' => 'Employee Registration','files' => ['employee_registration.php']],
     ['label' => 'Employee Report',      'files' => ['employee_report.php']],
@@ -15,6 +12,11 @@ $menu = [
     ['label' => 'User Account',         'files' => ['user_account.php']],
     ['label' => 'User Account Report',  'files' => ['user_account_report.php']],
 ];
+
+// Show only the menu links allowed for this user's role/account
+$menu = array_values(array_filter($all_menu, function ($item) {
+    return can_access_file($item['files'][0]);
+}));
 
 function menu_href($item) {
     $file = $item['files'][0];

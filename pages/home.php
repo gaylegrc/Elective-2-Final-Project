@@ -3,6 +3,8 @@ require_once __DIR__ . '/../php/auth_check.php';
 
 function h($v) { return htmlspecialchars((string)$v, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'); }
 
+$isAdmin = (current_user_role() === 'admin');
+
 // K-pop groups sold in the shop (cover = image in images/albums/, page = its POS page)
 $groups = [
     ['name' => 'SEVENTEEN', 'cover' => 'fml.jpg', 'album' => 'FML', 'page' => 'svt_page.php'],
@@ -47,9 +49,15 @@ $features = [
 
     <p class="home_welcome">
         Welcome, <strong><?php echo h($_SESSION['username']); ?></strong>!
-        You are logged in as <?php echo h($_SESSION['user_type']); ?>. Use the menu on the left, or the cards below, to get started.
+        You are logged in as <?php echo h($_SESSION['user_type']); ?>.
+        <?php if ($isAdmin): ?>
+            Use the menu on the left, or the cards below, to get started.
+        <?php else: ?>
+            Use the menu on the left to get started.
+        <?php endif; ?>
     </p>
 
+    <?php if ($isAdmin): ?>
     <!-- Introduction -->
     <section class="home_intro">
         <img class="home_logo" src="../images/logo-with-name.jpeg" alt="Asheury Rose Hallyu Records logo">
@@ -94,6 +102,7 @@ $features = [
             <?php endforeach; ?>
         </div>
     </section>
+    <?php endif; ?>
 
 </body>
 </html>

@@ -5,6 +5,34 @@
     outline: 3px solid #dc3545;
     border-radius: 6px;
 }
+
+/* Lock every album tile to 180px wide so long TXT titles wrap instead of stretching the card */
+.pic_group .pic_option {
+    width: 180px;
+    vertical-align: top;
+    margin: 5px 8px 12px;
+}
+
+/* Fix tall covers like The Dream Chapter: MAGIC from clipping */
+.pic_group .pic_option div img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Wrap long album titles cleanly inside the 180px card width */
+.pic_group .pic_option label {
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    white-space: normal;
+    word-wrap: break-word;
+    line-height: 1.25;
+    margin-top: 2px;
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
 /* the box the numpad is typing into */
 .input_box input.active_field {
     box-shadow: 0 0 0 2px #007bff;
@@ -19,30 +47,46 @@
 .pos_msg_success { color: #1e7e34; }
 .pos_msg_info    { color: #0c5460; }
 
-/* stack controls vertically and size the wrapper to the widest row */
-.pos_controls {
-    display: inline-flex;
-    flex-direction: column;
-    align-items: stretch;
+/* restore spacing and flexible width on the right column */
+.discount_col {
+    padding-left: 15px;
+    margin-left: -15px;
 }
 
-/* four buttons on one row */
-.action_row {
+/* align the radio options row with the left edge */
+.discount_col .option_row {
+    padding-left: 0 !important;
+}
+
+/* full-width block so top buttons, numpad, and checkout share the exact same width */
+.pos_controls {
     display: flex;
-    flex-wrap: nowrap;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* four buttons occupy the full width of the numpad without over-stretching */
+.action_row {
+    display: grid;
+    grid-template-columns: auto repeat(3, 1fr);
     gap: 8px;
+    width: 100%;
     margin-bottom: 10px;
 }
 
-/* full-width checkout button under the numpad */
+.discount_col .btn_process {
+    padding: 0 14px;
+}
+
+/* full-width checkout button directly below the numpad */
 .checkout_row {
-    margin-top: 10px;
+    margin-top: 8px;
     width: 100%;
 }
 
 .btn_checkout_wide {
     width: 100%;
-    height: 45px;
+    height: 55px;
     font-weight: bold;
     letter-spacing: 1px;
 }
