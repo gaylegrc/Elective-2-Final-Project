@@ -5,11 +5,11 @@ function h($v) { return htmlspecialchars((string)$v, ENT_QUOTES | ENT_SUBSTITUTE
 
 // K-pop groups sold in the shop (cover = image in images/albums/, page = its POS page)
 $groups = [
-    ['name' => 'SEVENTEEN', 'cover' => 'boys_be.jpeg', 'album' => 'Boys Be', 'page' => 'svt_page.php'],
+    ['name' => 'SEVENTEEN', 'cover' => 'fml.jpg', 'album' => 'FML', 'page' => 'svt_page.php'],
     ['name' => 'EXO', 'cover' => 'xoxo.jpg', 'album' => 'XOXO', 'page' => 'exo_page.php'],
     ['name' => 'NCT', 'cover' => 'regular_irregular.jpg', 'album' => 'NCT 127 Regular-Irregular', 'page' => 'nct_page.php'],
     ['name' => 'TXT', 'cover' => 'star.jpg', 'album' => 'The Dream Chapter: STAR', 'page' => 'txt_page.php'],
-    ['name' => 'DAY6', 'cover' => 'day.jpeg', 'album' => 'The Day', 'page' => 'day6_page.php'],
+    ['name' => 'DAY6', 'cover' => 'fourever.jpeg', 'album' => 'Fourever', 'page' => 'day6_page.php'],
 ];
 
 // What the system can do (each card opens that page in the display area)
