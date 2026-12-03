@@ -26,6 +26,7 @@ body {
     padding: 2px;
 }
 .login_title {
+    font-family: Georgia, 'Times New Roman', Times, serif;
     color: #4f74b0;
     font-size: 1.5rem;
     font-weight: 500;

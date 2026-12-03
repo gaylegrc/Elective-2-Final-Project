@@ -12,7 +12,7 @@ function select_options(array $options, $selected, $placeholder = '') {
 }
 
 $projectRoot = realpath(__DIR__ . '/..');
-$userTypes   = ['Admin', 'Cashier', 'Staff'];
+$userTypes   = ['Admin', 'HR' ,'Accountant', 'IT', 'Cashier'];
 $userStatuses = ['Active', 'Inactive'];
 
 function find_employee($conn, $number) {

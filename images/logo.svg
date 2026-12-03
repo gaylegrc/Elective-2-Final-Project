@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Asheury Rose Hallyu Records logo">
-  <circle cx="50" cy="50" r="46" fill="#F7CAC9" stroke="#91A8D0" stroke-width="6"/>
-  <ellipse cx="36" cy="70" rx="11" ry="8" transform="rotate(-20 36 70)" fill="#4f74b0"/>
-  <ellipse cx="66" cy="64" rx="11" ry="8" transform="rotate(-20 66 64)" fill="#4f74b0"/>
-  <rect x="43" y="30" width="5" height="40" fill="#4f74b0"/>
-  <rect x="73" y="24" width="5" height="40" fill="#4f74b0"/>
-  <polygon points="43,30 78,24 78,35 43,41" fill="#4f74b0"/>
-</svg>

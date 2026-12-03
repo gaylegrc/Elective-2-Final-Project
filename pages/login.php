@@ -59,7 +59,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <body>
 
     <div class="login_card">
-        <img src="../images/logo.svg" alt="Asheury Rose Hallyu Records" class="login_logo">
+        <img src="../images/asheury-rose_logo.jpeg" alt="Asheury Rose Hallyu Records" class="login_logo">
         <h1 class="login_title">Asheury Rose Hallyu Records</h1>
 
         <form id="login_form" class="login_form" action="login.php" method="POST" novalidate>
