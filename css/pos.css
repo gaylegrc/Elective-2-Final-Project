@@ -19,12 +19,32 @@
 .pos_msg_success { color: #1e7e34; }
 .pos_msg_info    { color: #0c5460; }
 
-/* five buttons instead of four: let them wrap */
+/* stack controls vertically and size the wrapper to the widest row */
+.pos_controls {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+/* four buttons on one row */
 .action_row {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     gap: 8px;
     margin-bottom: 10px;
+}
+
+/* full-width checkout button under the numpad */
+.checkout_row {
+    margin-top: 10px;
+    width: 100%;
+}
+
+.btn_checkout_wide {
+    width: 100%;
+    height: 45px;
+    font-weight: bold;
+    letter-spacing: 1px;
 }
 
 /* saved items of the current order */

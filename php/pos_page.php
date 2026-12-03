@@ -397,7 +397,6 @@ if ($item_name !== '' && preg_match('/^\d+$/', $quantity) && (int)$quantity > 0 
                         <button type="submit" id="btn_save" name="save" class="btn btn-success btn_process">SAVE</button>
                         <button type="submit" id="btn_new" name="new" class="btn btn-danger btn_process">NEW</button>
                         <button type="submit" id="btn_cancel" name="cancel" class="btn btn-warning btn_process">CANCEL</button>
-                        <button type="submit" id="btn_checkout" name="checkout" class="btn btn-dark btn_process">CHECKOUT</button>
                     </div>
 
                     <div class="numpad_row">
@@ -416,6 +415,10 @@ if ($item_name !== '' && preg_match('/^\d+$/', $quantity) && (int)$quantity > 0 
                             <button type="button" class="numpad_btn" data-value=".">.</button>
                             <button type="button" class="numpad_btn numpad_delete" id="numpad_delete" data-value="x">x</button>
                         </div>
+                    </div>
+
+                    <div class="checkout_row">
+                        <button type="submit" id="btn_checkout" name="checkout" class="btn btn-dark btn_process btn_checkout_wide">CHECKOUT</button>
                     </div>
                 </div>
             </div>
