@@ -1,0 +1,50 @@
+/* POS pages: additions on top of kpop.css */
+
+/* the album that was clicked gets a red box */
+.pic_option.selected {
+    outline: 3px solid #dc3545;
+    border-radius: 6px;
+}
+/* the box the numpad is typing into */
+.input_box input.active_field {
+    box-shadow: 0 0 0 2px #007bff;
+}
+
+/* messages under "Order Details" */
+.pos_msg {
+    padding: 4px 20px 8px;
+    font-weight: bold;
+}
+.pos_msg_error   { color: #dc3545; }
+.pos_msg_success { color: #1e7e34; }
+.pos_msg_info    { color: #0c5460; }
+
+/* five buttons instead of four: let them wrap */
+.action_row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+/* saved items of the current order */
+.order_items {
+    padding: 0 10px 40px 20px;
+}
+.order_items h6 {
+    font-weight: bold;
+}
+.order_items_empty {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #555555;
+}
+.order_items_table {
+    font-size: 0.85rem;
+    background-color: rgba(255, 255, 255, 0.55);
+}
+.order_items_table th.num,
+.order_items_table td.num {
+    text-align: right;
+    white-space: nowrap;
+}
