@@ -3,7 +3,8 @@ body {
     padding: 24px 28px 40px;
     font-family: Arial, Helvetica, sans-serif;
     color: #222222;
-    background-color: #f7cac9;
+    background: #F7CAC9;
+    background: linear-gradient(90deg, rgba(247, 202, 201, 1) 0%, rgba(145, 168, 209, 1) 100%);
 }
 .account_card {
     max-width: 980px;
