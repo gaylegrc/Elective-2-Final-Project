@@ -70,6 +70,7 @@ body {
 /* hide the little up/down arrows of number boxes */
 .pay_row input[type="number"] {
     -moz-appearance: textfield;
+    appearance: textfield;
 }
 .pay_row input[type="number"]::-webkit-outer-spin-button,
 .pay_row input[type="number"]::-webkit-inner-spin-button {

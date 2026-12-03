@@ -35,8 +35,8 @@ body {
 }
 .report_table thead th {
     border-bottom: none;
-    background-color: #800000;
-    color: #ffffff;
+    background-color: #F7CAC9;
+    color: black;
     white-space: nowrap;
 }
 .report_table td {
